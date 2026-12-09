@@ -5,6 +5,9 @@ Projeto de Extensão — tecnologia a serviço de uma igreja.
 
 ![Painel ao vivo](docs/screenshots/08-painel-presentes.png)
 
+**Equipe:** Camila Oliveira (108869) · Vitor Souza (107889) · Vinicius Gabriel (109886) · Bruno Menezes (108775) — Ciência da Computação, turma CDC.6NA.
+Projeto desenvolvido para a Congregação Cristã no Brasil de São Lourenço da Serra.
+
 ## O problema
 
 Nos cultos, a igreja precisa saber **quais crianças entraram, em que sala estão e quais já saíram** — e garantir que
