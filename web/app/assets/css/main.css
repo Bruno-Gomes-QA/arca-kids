@@ -1,0 +1,72 @@
+@import '@fontsource-variable/nunito';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Paleta Arca Kids+ — azul-céu, amarelo-sol, coral, menta, creme */
+    --background: 40 100% 97%;      /* creme #FFF9EF */
+    --foreground: 222 30% 14%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 30% 14%;
+    --primary: 215 82% 48%;         /* azul (botões; contraste AA c/ branco) */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 45 100% 62%;       /* amarelo-sol #FFC93C */
+    --secondary-foreground: 35 80% 14%;
+    --muted: 38 40% 93%;
+    --muted-foreground: 220 10% 40%;
+    --accent: 213 92% 94%;
+    --accent-foreground: 215 82% 36%;
+    --destructive: 6 78% 52%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 156 62% 32%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 95% 50%;
+    --warning-foreground: 35 80% 12%;
+    --border: 36 30% 88%;
+    --input: 36 30% 84%;
+    --ring: 213 92% 63%;
+    --radius: 1rem;
+    --sidebar-background: 213 60% 97%;
+    --sidebar-foreground: 222 25% 22%;
+    --sidebar-accent: 213 92% 92%;
+    --sidebar-border: 213 40% 90%;
+  }
+  .dark {
+    --background: 222 28% 10%;
+    --foreground: 40 40% 94%;
+    --card: 222 24% 14%;
+    --card-foreground: 40 40% 94%;
+    --primary: 213 92% 63%;
+    --primary-foreground: 222 40% 10%;
+    --secondary: 45 90% 55%;
+    --secondary-foreground: 35 80% 10%;
+    --muted: 222 20% 18%;
+    --muted-foreground: 220 12% 68%;
+    --accent: 222 30% 22%;
+    --accent-foreground: 213 92% 80%;
+    --destructive: 6 80% 62%;
+    --success: 156 55% 52%;
+    --success-foreground: 222 40% 8%;
+    --border: 222 18% 22%;
+    --input: 222 18% 26%;
+    --sidebar-background: 222 30% 12%;
+    --sidebar-foreground: 40 30% 88%;
+    --sidebar-accent: 222 30% 22%;
+    --sidebar-border: 222 20% 20%;
+  }
+  * { @apply border-border; }
+  body { @apply bg-background text-foreground font-sans antialiased; }
+  html { scroll-behavior: smooth; }
+}
+
+@layer utilities {
+  .bg-confetti {
+    background-image:
+      radial-gradient(circle at 12% 18%, hsl(45 100% 62% / .35) 0 10px, transparent 11px),
+      radial-gradient(circle at 88% 12%, hsl(6 100% 71% / .30) 0 14px, transparent 15px),
+      radial-gradient(circle at 78% 82%, hsl(156 60% 55% / .30) 0 12px, transparent 13px),
+      radial-gradient(circle at 8% 86%, hsl(213 92% 63% / .30) 0 16px, transparent 17px);
+  }
+}

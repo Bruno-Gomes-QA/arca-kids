@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" role="img" aria-label="Arca Kids+">
+  <g transform="translate(6 6) scale(.52)">
+  <defs>
+    <clipPath id="rr2"><rect width="512" height="512" rx="112"/></clipPath>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E3F1FF"/><stop offset="1" stop-color="#FFF9EF"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#sky2)"/>
+  <!-- sol / mais -->
+  <circle cx="256" cy="108" r="58" fill="#FFC93C"/>
+  <rect x="244" y="76" width="24" height="64" rx="12" fill="#fff"/>
+  <rect x="224" y="96" width="64" height="24" rx="12" fill="#fff"/>
+  <!-- cabine -->
+  <path d="M120 212 Q120 176 156 176 H356 Q392 176 392 212 V318 H120 Z" fill="#4F9DF7"/>
+  <path d="M104 214 L256 150 L408 214" fill="none" stroke="#2F7FE6" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- carinhas nas janelas -->
+  <g>
+    <circle cx="188" cy="262" r="38" fill="#FFF9EF"/>
+    <circle cx="164" cy="232" r="13" fill="#C98A5B"/><circle cx="212" cy="232" r="13" fill="#C98A5B"/>
+    <circle cx="188" cy="262" r="33" fill="#E6A872"/>
+    <circle cx="176" cy="257" r="5" fill="#3A2A20"/><circle cx="200" cy="257" r="5" fill="#3A2A20"/>
+    <ellipse cx="188" cy="273" rx="8" ry="6" fill="#3A2A20"/>
+  </g>
+  <g>
+    <circle cx="256" cy="262" r="38" fill="#FFF9EF"/>
+    <ellipse cx="240" cy="220" rx="9" ry="22" fill="#FFB3C1"/><ellipse cx="272" cy="220" rx="9" ry="22" fill="#FFB3C1"/>
+    <circle cx="256" cy="262" r="33" fill="#FFFFFF" stroke="#FFD3DB" stroke-width="3"/>
+    <circle cx="244" cy="257" r="5" fill="#3A2A20"/><circle cx="268" cy="257" r="5" fill="#3A2A20"/>
+    <path d="M247 272 Q256 281 265 272" fill="none" stroke="#3A2A20" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g>
+    <circle cx="324" cy="262" r="38" fill="#FFF9EF"/>
+    <path d="M296 238 L302 214 L318 230 Z M352 238 L346 214 L330 230 Z" fill="#FFC93C"/>
+    <circle cx="324" cy="262" r="33" fill="#FFD76A"/>
+    <circle cx="312" cy="257" r="5" fill="#3A2A20"/><circle cx="336" cy="257" r="5" fill="#3A2A20"/>
+    <path d="M318 272 L324 278 L330 272 Z" fill="#3A2A20"/>
+  </g>
+  <!-- casco -->
+  <path d="M64 300 H448 Q440 392 360 420 H152 Q72 392 64 300 Z" fill="#FF7A6B"/>
+  <path d="M82 336 H430" stroke="#FFF9EF" stroke-width="12" stroke-linecap="round" opacity=".85"/>
+  <g clip-path="url(#rr2)">
+  <path d="M-20 432 Q20 404 60 432 T140 432 T220 432 T300 432 T380 432 T460 432 T540 432 V512 H-20 Z" fill="#3DCB8C" opacity=".9"/>
+  <path d="M-20 462 Q20 440 60 462 T140 462 T220 462 T300 462 T380 462 T460 462 T540 462 V512 H-20 Z" fill="#2FB57A"/>
+  </g>
+</g>
+  <text x="300" y="138" font-family="Nunito, 'Trebuchet MS', Arial, sans-serif" font-weight="900" font-size="104" fill="#1F6FDB" letter-spacing="-2">Arca</text>
+  <text x="300" y="240" font-family="Nunito, 'Trebuchet MS', Arial, sans-serif" font-weight="900" font-size="104" letter-spacing="-2"><tspan fill="#FF7A6B">Kids</tspan><tspan fill="#FFC93C">+</tspan></text>
+</svg>

@@ -1,0 +1,32 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: arca
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-arca_dev}
+      POSTGRES_DB: arca_kids
+    volumes: [pgdata:/var/lib/postgresql/data]
+    ports: ["5432:5432"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U arca -d arca_kids"]
+      interval: 5s
+      retries: 10
+
+  api:
+    build: ./api
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://arca:${POSTGRES_PASSWORD:-arca_dev}@db:5432/arca_kids
+    depends_on:
+      db: {condition: service_healthy}
+    ports: ["8000:8000"]
+
+  web:
+    build: ./web
+    environment:
+      NUXT_API_URL: http://api:8000
+    depends_on: [api]
+    ports: ["3000:3000"]
+
+volumes:
+  pgdata:

@@ -1,0 +1,34 @@
+{
+  "name": "arca-kids-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Arca Kids+ — Nuxt 4 + Tailwind (SPA)",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "typecheck": "nuxt typecheck"
+  },
+  "packageManager": "bun@1.3.10",
+  "dependencies": {
+    "@fontsource-variable/nunito": "^5.2.0",
+    "@pinia/nuxt": "^0.11.3",
+    "@vueuse/core": "^14.2.1",
+    "nuxt": "^4.3.1",
+    "pinia": "^3.0.4",
+    "vue-sonner": "^2.0.9"
+  },
+  "devDependencies": {
+    "@nuxtjs/tailwindcss": "^6.14.0",
+    "@types/node": "^25.9.1",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-vue-next": "^0.576.0",
+    "tailwind-merge": "^3.5.0",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.9.3",
+    "vue-tsc": "^3.2.5"
+  }
+}
